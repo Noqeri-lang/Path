@@ -1,6 +1,10 @@
-# noqeri-path
+# Path ()
 
-Part of the Noqeri project ecosystem.
+**Path manipulation.**
+
+## Overview
+
+Path provides portable path parsing, joining, normalization, and manipulation utilities.
 
 ## License
 
