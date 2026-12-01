@@ -1,4 +1,4 @@
-# Path ()
+# Path (noqeri-path)
 
 **Path manipulation.**
 
